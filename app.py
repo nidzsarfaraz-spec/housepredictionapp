@@ -6,10 +6,10 @@ reg=pickle.load(open("house_pred.pkl","rb"))
 
 st.title("House Price Prediction app")
 
-Area= st.number_input("Enter Area in (sqft),min_value ")
+Area= st.number_input("Enter Area in (sqft)",min_value=100)
 bedroom = st.selectbox("Select Bed rooms",options=[1,2,3,4,5,6])
-bathroom =st.selectbox("Select Bathrooms",options[1,2,3,4])
-location_score=st.slider("Enter location_score",min_value=1.0)
+bathroom =st.selectbox("Select Bathrooms",options=[1,2,3,4])
+location_score=st.number_input("Enter location_score",min_value=1.0)
 age=st.slider("Input age",0,50)
 
 
